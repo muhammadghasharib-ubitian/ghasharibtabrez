@@ -1,0 +1,1 @@
+export const ADMIN_BASE_PATH = "/admin-x01xx" as const;

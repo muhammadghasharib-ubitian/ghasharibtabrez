@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /login
+Disallow: /reset-password
+Disallow: /admin-x01xx
+Disallow: /api/
+
+Sitemap: https://ghasharibtabrez.netlify.app/sitemap.xml
